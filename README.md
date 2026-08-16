@@ -37,3 +37,4 @@ Multi-agent orchestration · durable scheduling · eval harnesses for non-determ
 ---
 
 BS Computer Science, USC · MS Financial Economics, Columbia Business School
+
